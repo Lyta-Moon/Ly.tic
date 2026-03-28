@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moto Shop</title>
+  <link rel="stylesheet" href="style1.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    }
+
+    /* Navbar */
+    .navbar {
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1518655048521-f130df041f66') center/cover no-repeat;
+      background: url(/image/image\ copy\ 5.png);
+      height: 80vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .hero h1 {
+      position: relative;
+      z-index: 2;
+      font-size: 3rem;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Cards */
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      text-align: center;
+    }
+
+    .btn-success {
+      border-radius: 20px;
+    }
+
+    /* Section titles */
+    h2 {
+      font-weight: bold;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: #0d6efd;
+      display: block;
+      margin: 10px auto;
+      border-radius: 2px;
+    }
+
+    /* Contact form */
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<!-- <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MotoShop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+
+<div class="container" id="bike">
+        <nav>
+            
+            <img src="/image/image copy.png" class="logo">
+            <!-- <a href="#" class="btn">Test drive</a> -->
+             <div class="menu-bar">
+          <ul>
+              <li class="active"><a href="#"> <i class="fa-solid fa-house"></i>Home</a>
+                <div class="sub-menu-1">
+                    <ul>
+                        <li><a href="#">Mission</a>
+                        <li><a href="#">Vision</a>
+                        <li><a href="#">Team</a>
+
+                        </li>
+                    </ul>
+                </div>
+            </li>
+              <li class="active"><a href="#"> <i class="fa-solid fa-users"></i>Dealers</a>
+                <div class="sub-menu-1">
+                    <ul>
+                        <li><a href="#">Mission</a>
+                        <li><a href="#">Vision</a>
+                        <li><a href="#">Team</a>
+
+                        </li>
+                    </ul>
+                </div>
+            
+            </li>
+              <li class="active"><a href="#"> <i class="fa-solid fa-contacts"></i>Contact Us</a>
+                <div class="sub-menu-1">
+                    <ul>
+                        <li><a href="#">Mission</a>
+                        <li><a href="#">Vision</a>
+                        <li><a href="#">Team</a>
+
+                        </li>
+                    </ul>
+                </div>
+            
+            </li>
+
+            </ul>
+    
+        </nav>
+    
+</div>
+
+
+
+    <!-- <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div> -->
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Best Motorbikes in Cambodia</h1>
+</section>
+
+<!-- Shop Section -->
+<section id="shop" class="container my-5">
+  <h2 class="text-center mb-4">Our Motorbikes</h2>
+  <div class="row" id="bikeList"></div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container my-5">
+  <h2 class="text-center mb-4">Contact Us</h2>
+  <form onsubmit="submitForm(event)">
+    <div class="mb-3">
+      <input type="text" class="form-control" placeholder="Your Name" required>
+    </div>
+    <div class="mb-3">
+      <input type="email" class="form-control" placeholder="Your Email" required>
+    </div>
+    <div class="mb-3">
+      <textarea class="form-control" placeholder="Message" required></textarea>
+    </div>
+    <button class="btn btn-primary w-100">Send</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 MotoShop. All rights reserved.</p>
+</footer>
+
+<script>
+const bikes = [
+  {
+    name: "Honda Click 160",
+    price: "$2,800",
+    img: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc"
+  },
+  {
+    name: "Yamaha NMAX",
+    price: "$3,200",
+    img: "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2"
+  },
+  {
+    name: "Suzuki GSX",
+    price: "$4,500",
+    img: "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+  }
+  
+];
+
+const bikeList = document.getElementById("bikeList");
+
+bikes.forEach(bike => {
+  bikeList.innerHTML += `
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="${bike.img}" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">${bike.name}</h5>
+          <p class="card-text">${bike.price}</p>
+          <button class="btn btn-success" onclick="buyBike('${bike.name}')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  `;
+});
+
+function buyBike(name) {
+  alert("You selected: " + name);
+}
+
+function submitForm(e) {
+  e.preventDefault();
+  alert("Message sent successfully!");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+import React from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+
+export default function HondaMotorsWebsite() {
+  return (
+    <div className="min-h-screen bg-gray-50 p-6">
+      {/* Header */}
+      <header className="flex justify-between items-center mb-10">
+        <h1 className="text-2xl font-bold">Honda Motors Cambodia</h1>
+        <nav className="space-x-4">
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section id="home" className="text-center mb-16">
+        <motion.h2
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-4xl font-bold mb-4"
+        >
+          Premium Honda Motorcycles
+        </motion.h2>
+        <p className="text-gray-600 mb-6">
+          Discover the latest Honda bikes with top performance and reliability.
+        </p>
+        <Button>Explore Now</Button>
+      </section>
+
+      {/* Products Section */}
+      <section id="products" className="mb-16">
+        <h3 className="text-2xl font-semibold mb-6">Our Motorcycles</h3>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {["Honda Click", "Honda Dream", "Honda ADV"].map((bike) => (
+            <Card key={bike} className="rounded-2xl shadow-md">
+              <CardContent className="p-4">
+                <div className="h-40 bg-gray-200 rounded-xl mb-4" />
+                <h4 className="text-lg font-semibold">{bike}</h4>
+                <p className="text-gray-500 text-sm mb-3">
+                  Reliable, stylish, and fuel-efficient.
+                </p>
+                <Button size="sm">View Details</Button>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="mb-16">
+        <h3 className="text-2xl font-semibold mb-4">About Us</h3>
+        <p className="text-gray-600 max-w-2xl">
+          We are a trusted Honda motorcycle dealer in Cambodia, offering genuine
+          bikes, spare parts, and excellent customer service.
+        </p>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="mb-16">
+        <h3 className="text-2xl font-semibold mb-4">Contact Us</h3>
+        <p className="text-gray-600 mb-4">Phone: +855 XX XXX XXX</p>
+        <p className="text-gray-600 mb-4">Email: info@hondamotors.com</p>
+        <Button>Get in Touch</Button>
+      </section>
+
+      {/* Footer */}
+      <footer className="text-center text-gray-500 text-sm mt-10">
+        © {new Date().getFullYear()} Honda Motors Cambodia. All rights reserved.
+      </footer>
+    </div>
+  );
+}

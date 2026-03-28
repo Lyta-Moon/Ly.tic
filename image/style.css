@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding:0 ;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+/* list */
+
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}  */
+body{
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    font-family:  sans-serif;
+}
+
+.nav-menu-bar{
+    background: rgb(red);
+    text-align: center;
+     width: 100%;
+    /* margin-top: 100px;   */
+     text-align: center;
+    margin-left: 100px;
+    height: 50px;  
+}
+.menu-bar ul 
+{
+    display: inline-flex;
+    list-style: none;
+    color: #fff;
+}
+.menu-bar ul li
+{
+    width: 100%px;
+    margin: 15px;
+    padding: 15px;
+} 
+
+/* .container nav {
+    width: 100%px;
+    margin: 15px;
+    padding: 15px;
+} */
+
+
+.menu-bar ul li a 
+{
+    text-decoration: none;
+    color: #fff;
+}
+.active, .menu-bar ul li :hover
+{
+    background: #a8a2a4;
+    border-radius: 3px;
+
+}
+.menu-bar .fa
+{
+    margin-right: 8px;
+}
+.sub-menu-1
+{
+    display: none;
+}
+.menu-bar ul li:hover .sub-menu-1
+{
+    display: block;
+    position: absolute;
+    background: rgb(184, 192, 184);
+    margin-top: 15px;
+    margin-left: -15px;
+}
+.menu-bar ul li:hover .sub-menu-1 ul 
+{
+    display: block;
+    margin: 10px;
+}
+/* body */
+
+.container{
+    width: 90%;
+    height: 100vh;
+   /* background-image: url(/image/image\ copy\ 5.png);  */
+    background-size: cover;
+    background-position:center;
+    padding: 20px 10%;
+    transition: background-image 0.3s;
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .logo{
+    width: 160px;
+    cursor: pointer;
+}
+nav .btn{
+    text-decoration: none;
+    color: #fff;
+    background: #333;
+    padding: 15px 50px;
+    border-radius:30px ;
+}
+/* .content{
+    margin-top: 10%;
+}
+.content h2 {
+color: red;
+font-size: 34px;
+}
+.content h1{
+    font-size: 100px;
+    color: #222;
+    margin-top: -25px;
+}
+.content p{
+    max-width: 380px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #555;
+}
+.content h3{
+    margin-top: 30px;
+    font-weight: 600;
+    font-size: 24px;
+}
+.colour-select div{
+    background: #333;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.colour-select{
+    display: flex;
+    margin-top: 30px;
+}
+.colour-select #red{
+    background: red;
+}
+.colour-select #blue{
+    background: blue;
+}
+.colour-select #black{
+    background: #000;
+}
+
+ */
+:root {
+    --primary-color: #f0a130;
+    --background-color: #080808;
+    --header-background-color: #080808;
+    --text-light:#767268;
+    --white:#ffffff;
+    --max-width:1200px;
+    --header-font:"Roboto condensed",sans-serif;
+}
+img{
+    display: flex;
+    width: 100%;
+}
+a {
+    text-decoration:none ;
+    transition: 0.3s;
+}
+ul {
+    list-style: none;
+}
+html,
+body{
+    font-family: "Roboto" sans-serif;
+
+}
+header{
+    background-color: var(--header-background-color);
+}
+nav {
+    position: fixed;
+    isolation: isolate;
+    width: 100%;
+    z-index: 9;
+}
+.nav_header{
+    padding: 1rem;
+}
